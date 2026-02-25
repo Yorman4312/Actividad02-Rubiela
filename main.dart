@@ -19,17 +19,17 @@ void limpiarConsola() {
 void main() {
   int opcion = 0;
 
-  print('==========================================');
-  print('       SISTEMA DE GESTIÓN DE BIBLIOTECA   ');
-  print('==========================================');
+  print('===========================================');
+  print('SISTEMA DE GESTIÓN DE CÁTALOGO DE PELÍCULAS');
+  print('===========================================');
 
   while (opcion != 5) {
     print('');
     print('---------- MENÚ PRINCIPAL ----------');
-    print(' 1. Agregar libro');
-    print(' 2. Listar libros');
-    print(' 3. Actualizar libro');
-    print(' 4. Eliminar libro');
+    print(' 1. Agregar película');
+    print(' 2. Listar películas');
+    print(' 3. Actualizar película');
+    print(' 4. Eliminar película');
     print(' 5. Salir');
     print('-------------------------------------');
     stdout.write(' Seleccione una opción: ');
